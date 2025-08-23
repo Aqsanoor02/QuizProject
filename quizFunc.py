@@ -22,8 +22,7 @@ def quiz(topic):
             elif player_ans == 'R':
                 print("\nRestarting quiz...\n")
                 print(f'You anwered questions {ans_count-1}, You scored {score}, wrong answers = {wrong}')
-
-                return 
+                quiz(topic) 
             elif player_ans == q["answer"]:
                 score += 1
                 print("✅ Correct")
